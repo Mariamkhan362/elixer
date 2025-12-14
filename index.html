@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+  <!--Top nav section-->
+  <section id="top-nav" class="top-nav section">
+    <div class="top-navs">
+      <div class="container">
+        <div class="top-row align-items-center">
+          <div class="Top-nav">
+            <div class="col-auto d-none d-lg-block"
+              style="position:relative; top:17px; font-size: 12px; font-weight:700;">
+              <i class="ri-map-pin-2-line"></i>
+              <span>1010 Avenue, New York, NY 10018 US.</span>
+            </div>
+            <div class="col-auto" style="position: relative;left:260px; top: -3px; font-size: 12px; font-weight:700;">
+              <i class="ri-phone-fill"></i>
+              <span>212 386 5575,212 386 5576</span>
+
+            </div>
+            <div class="col-auto" style="position: relative; left:850px;top:-23px; font-size: 12px; font-weight:700;">
+              <i class="ri-time-fill"></i>
+              <span>Mon-Sat, 8.00-18.00. Sunday CLOSED</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!--Navbar section-->
+  <section id="Navbar" class="Navbar section">
+    <div class="sticky-top">
+      <nav class="navbar navbar-expand-lg"
+        style="background-color:rgba(255, 255, 255, 0.85); margin-bottom: -3.688rem; box-shadow: 0 1px 3px rgba(0, 0, 0, .15);">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img src="./assets/img/logo-dark.png" class="logo">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-link" style="color: #2a3855; font-weight:600;">
+                <a href="#home">Home</a>
+              </li>
+              <li class="nav-link" style="color: #2a3855; font-weight: 600;">
+                <a href="./service.html">Services</a>
+              </li>
+              <li class="nav-link" style="color: #2a3855; font-weight: 600;">
+                <a href="./login.html">Login</a>
+              </li>
+              <li class="nav-link" style="color: #2a3855; font-weight: 600;">
+                <a href="./registration.html">Registration</a>
+              </li>
+
+              <li class="nav-link" style="color: #2a3855; font-weight: 600;">
+                <a href="./newsroom.html">News Room</a>
+              </li>
+              <li class="nav-link" style="color: #2a3855; font-weight: 600;">
+                <a href="./singlenews.html">Single News</a>
+
+              </li>
+              <li class="nav-link" style="color: #2a3855; font-weight: 600;">
+                <a href="contact.html">
+                  Contact
+                </a>
+
+            </ul>
+            </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <button class="btn" type="submit">Purchase</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </section>
+  <!--Main section-->
+  <section id="main" class="main section">
+    <div id="carouselExampleAutoplaying" class="swipper-nav" data-bs-ride="carousel" data-bs-pause="false"
+      data-bs-interval="3000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./assets/img/main.img1.jpg" class="d-block w-100" alt="...">
+         <div class="Main">
+              <h2 class="main-heading">Growth Partners</h2>
+              <p class="main-text">Connect with top consultants hand-picked by<br> Elixir consulting and finance.</p>
+              <a href="btn" class="readmore">Read more<i class="ri-arrow-right-s-line"></i></a>
+              <a href="btn" class="contact-us">Contact Us<i class="ri-arrow-right-s-line"></i></a>
+            </div>
+        </div>
+        <div class="carousel-item">
+          <img src="./assets/img/main.img2.jpg" class="d-block w-100" alt="...">
+          <div class="Main">
+            <h2 class="main-heading">Helping Leaders</h2>
+            <p class="main-text">We look forward to help you in taking your<br> company to new height</p>
+            <a href="btn" class="readmore">Readmore<i class="ri-arrow-right-s-line"></i></a>
+            <a href="btn" class="contact-us">Contact Us<i class="ri-arrow-right-s-line"></i></a>
+
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="./assets/img/main.img3.jpg" class="d-block w-100" alt="...">
+          <div class="Main">
+            <h2 class="main-heading">Expert Consultants</h2>
+            <p class="main-text">Over 10 years of experience in helping clients<br> finding comprehensive solutions</p>
+            <a href="btn" class="readmore">Readmore<i class="ri-arrow-right-s-line"></i></a>
+            <a href="btn" class="contact-us">Contact Us<i class="ri-arrow-right-s-line"></i></a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" style="color:black; position: relative;left: 60px; top:170px;"
+          aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+  <!--Welcome section-->
+  <section id="Welcome" class="welcome section">
+    <div class="container">
+      <h3 class="welcome-heading fs-lg-3 text-center">Welcome to the Elixir</h3>
+      <p class="px-lg-4 mt-3 text-center" style="opacity: 0.7; font-size:17px;">Get expert consultancy and support with
+        Elixir, an advisory firm<br> that stand by your side always.</p>
+      <hr class="welcome-line">
+      <div class="row" data-aos="zoom-out" data-aos-duration="1000">
+        <div class="col-md-3">
+          <div class="wc-cards text-center">
+            <i class="ri-cast-line"></i>
+            <h4>Business Consulting</h4>
+            <p>Solution for every business<br> related problems, readily<br> and skillfully. </p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="wc-cards text-center">
+            <i class="ri-notification-3-line"></i>
+            <h4>Risk Management</h4>
+            <p>Calculate every possible risk<br> in your business, take<br> control over them.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="wc-cards text-center">
+            <i class="ri-lightbulb-line"></i>
+            <h4>Market Research</h4>
+            <p>Know the market before<br> taking any step, reduce<br> risks before you go.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="wc-cards text-center">
+            <i class="ri-customer-service-fill"></i>
+            <h4>Quality Services</h4>
+            <p>Experience unparalleled<br> service, from beginning <br>to final construction.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Videoscreenshot section-->
+  <section id="video" class="video section mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center">
+          <div class="videoimg">
+            <img src="./assets/img/video-screenshot-2.jpg"
+              style="width:100%; border-radius: 13px; margin-top: 45px; margin-bottom: -35px;" />
+          </div>
+          <button class="btn-elixir-play"><i class="ri-play-large-fill"></i></button>
+        </div>
+      </div>
+      <div class="row ">
+        <div class="col-md-4">
+          <div class="video-cards">
+            <i class="ri-group-fill"></i>
+            <span>Awesome Team</span>
+            <p>Before talking destination, we shine a <br>spotlight across your organization<br>
+              to fully understand it.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="video-cards">
+            <i class="ri-discuss-fill"></i>
+            <span>Excellent Support</span>
+            <p>If you face any trouble, you can always<br> let our dedicated support team<br> help you. They are ready
+              for you 24/7.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="video-cards">
+            <i class="ri-flashlight-fill"></i>
+            <span>Faster Performance</span>
+            <p>We develop a systematic well-ordered<br> process of analysis, from concept<br> through implementation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Services section-->
+  <section id="Services" class="services section" style="background-color: #fafafa; margin-top:100px ;">
+    <div class="container">
+      <h3 class="services-heading text-center">Our Services</h3>
+      <hr class="service-line">
+      <div class="row" style="background-color: white; border-radius: 12px;">
+        <div class="col-md-6">
+          <div class="service-cards">
+            <img src="./assets/img/service.img1.jpg" style="width:550px;" />
+          </div>
+        </div>
+        <div class="col-md-6" style="margin-top:55px; padding:55px;">
+          <div class="service-cards">
+            <h3>Business Consulting</h3>
+            <p>As one of the world’s largest accountancy networks, elixir<br> helps a diverse range of clients with a
+              diverse range of <br>needs.This is especially true of our Advisory Practice, which <br> provides corporate
+              finance
+              and transaction services,<br> business restructuring.</p>
+            <div class="service-btn">
+              <a href="#">Learn More</a>
+              <div class="overflow-hidden ms-2"><span class="d-inline-block">⟶</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6" style="margin-top:55px; padding:55px;">
+          <div class="service-cards">
+            <h3>Tax consulting</h3>
+            <p>Elixir serves clients across the country and around the world<br> as they navigate an increasingly
+              complex
+              tax landscape. Our<br> tax professionals draw on deep experience and industry- <br>specific knowledge to
+              deliver
+              clients the insights and<br> innovation they need.</p>
+            <div class="service-btn">
+              <a href="#">Learn More</a>
+              <div class="overflow-hidden ms-2"><span class="d-inline-block">⟶</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="service-cards">
+            <img src="./assets/img/service.img2.jpg" style="width: 577px; position: relative; right:19px;" />
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="service-cards">
+            <img src="./assets/img/service.img3.jpg" style="width:550px;" />
+          </div>
+        </div>
+        <div class="col-md-6" style="margin-top:55px; padding:55px;">
+          <div class="service-cards">
+            <h3>Advisory</h3>
+            <p>To help you understand what this road looks like, we<br> surveyed 1165 digital marketers across Europe
+              and
+              North<br> America to explore current trends and priorities in digital<br> marketing.</p>
+            <div class="service-btn">
+              <a href="#">Learn More</a>
+              <div class="overflow-hidden ms-2"><span class="d-inline-block">⟶</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:90px;">
+        <div class="col-md-4">
+          <div class="service-icons">
+            <i class="ri-keyboard-box-line"></i>
+            <span>Special financing</span>
+            <p>Apply for special financial support and<br> earn exclusive rewards. </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-icons">
+            <i class="ri-chat-2-fill"></i>
+            <span>Chat with team</span>
+            <p>Have a question? Chat online with an<br> expert.
+              <a href="#!" class="chat">Start chatting <i class="ri-share-box-fill"></i></a>
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-icons">
+            <i class="ri-phone-fill"></i>
+            <span>Call a specialist</span>
+            <p>Our 24/7 support team is ready for you<br> at 1-800-MY-Elixir.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Choose Elixir section-->
+  <section id="Choose-elixir" class="choose section" style="background-color: white;">
+    <div class="container">
+      <h2 class="choose-heading text-center mt-5 pt-5">Why Choose Elixir</h2>
+      <hr class="welcome-line mt-3 mb-8">
+      <div class="row">
+        <div class="col-md-6">
+          <div class="choose-img">
+            <img src="./assets/img/why-choose-us.jpg" style="max-width:100%; border-radius: 10px;" />
+          </div>
+        </div>
+        <div class="col-lg-6 px-lg-5 mt-6 mt-lg-0">
+          <div class="px-4 px-sm-0">
+            <div class="overflow-hidden">
+              <i class="ri-message-2-fill"></i>
+              <span>We Are Professional</span>
+              <p>We resource, train, speak, mentor and encourage; marketplace<br> leaders, business owners and career
+                professionals to be<br> effective in the workplace.</p>
+            </div>
+          </div>
+          <div class="px-4 px-sm-0">
+            <div class="overflow-hidden">
+              <i class="ri-palette-fill"></i>
+              <span>We Are Creative</span>
+              <p>With so many factors to consider when deciding how to<br> characterize your company , wouldn’t it be
+                great
+                to have a<br> group of forward-thinking, well-informed individuals on board<br>who know what they’re
+                doing?</p>
+            </div>
+          </div>
+          <div class="px-4 px-sm-0">
+            <div class="overflow-hidden">
+              <i class="ri-timer-fill"></i>
+              <span>24/7 Great Support</span>
+              <p>Design clever and compelling marketing strategies, improve<br> product positioning, and drive
+                conversion
+                rates, Elixir is all time<br> available to guide you.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Contact Us section-->
+  <section id="contact-us" class="contact section" style="background-color:#2A3855; padding-top:70px; padding-bottom:70px; margin-top: 50px;
+    margin-bottom: 50px;">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md">
+          <div class="contact-text">
+            <h4 class="text-white mb-0">If you have any query related investment... we are available 24/7</h4>
+          </div>
+        </div>
+        <div class="col-md-auto" style="margin-right:80px; color: #000;"><a href="contact.html">Contact Us</a></div>
+      </div>
+    </div>
+  </section>
+  <!--Things section-->
+  <section id="Things" class="things section" style="padding:40px;">
+    <div class="container">
+      <h2 class=" choose-heading text-center">Things You Get</h2>
+      <hr class="welcome-line mt-3">
+      <div class="row">
+        <div class="col-md-6 col-lg-4 text-center">
+          <div class="overflow-hidden"><img src="./assets/img/think.img1.png" alt="icon" height="37"></div>
+          <div class="overflow-hidden">
+            <h5 class="mt-3">Creative Support</h5>
+          </div>
+          <div class="overflow-hidden">
+            <p class="mb-5 mt-0">We transform brands, grow<br> businesses, and tell brand and product<br> stories in a
+              most
+              creative way.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 text-center">
+          <div class="overflow-hidden"><img src="./assets/img/think.img2.png" alt="icon" height="37"></div>
+          <div class="overflow-hidden">
+            <h5 class="mt-3">Creating Experiences</h5>
+          </div>
+          <div class="overflow-hidden">
+            <p class="mb-5 mt-0">We cover a large range of creative<br> platforms and digital projects with one<br>
+              purpose: to create experiences.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 text-center">
+          <div class="overflow-hidden"><img src="./assets/img/think.img3.png" alt="icon" height="37"></div>
+          <div class="overflow-hidden">
+            <h5 class="mt-3">Product Consulting</h5>
+          </div>
+          <div class="overflow-hidden">
+            <p class="mb-5 mt-0">We guide you through the pipelines<br> that generate new products with<br> higher
+              potential and lower risk.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mt-5 text-center">
+          <div class="overflow-hidden"><img src="./assets/img/think.img4.png" alt="icon" height="37"></div>
+          <div class="overflow-hidden">
+            <h5 class="mt-3">Business Boosting</h5>
+          </div>
+          <div class="overflow-hidden">
+            <p class="mb-0 mt-0">We provide energy-efficient and <br>environmentally conservative <br>solutions to our
+              clients to boost their<br> business.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mt-5 text-center">
+          <div class="overflow-hidden"><img src="./assets/img/think.img5.png" alt="icon" height="37"></div>
+          <div class="overflow-hidden">
+            <h5 class="mt-3">Strategic Approach</h5>
+          </div>
+          <div class="overflow-hidden">
+            <p class="mb-0 mt-0">Based on solid strategic framework<br> and real, relevant research, we create<br>
+              prototypes, not presentations.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mt-5 text-center">
+          <div class="overflow-hidden"><img src="./assets/img/think.img6.png" alt="icon" height="37"></div>
+          <div class="overflow-hidden">
+            <h5 class="mt-3">Logistic Consulting</h5>
+          </div>
+          <div class="overflow-hidden">
+            <p class="mb-0 mt-0">We work buy side and sell side to give<br> our clienrts hard hitting answers and<br>
+              focus hard on best opportunities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Request call section-->
+  <section id="Request-call" class="request-call section" style="background-color: #2A3855; padding:100px;">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="border border-2 border-warning p-4 py-lg-5 text-center rounded-3">
+            <div class="overflow-hidden">
+              <h4 class="text-white" style="font-size: 28px; margin-bottom: 21px; font-weight: 700;">Request a call back
+              </h4>
+            </div>
+            <div class="overflow-hidden">
+              <p class="px-lg-1 text-100 mb-0" style="color: white; opacity: 1;">Would you like to speak to one of our
+                financial advisers over the phone?<br> Just submit your details and we’ll be<br> in touch shortly. You
+                can also email<br> us if you would prefer.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8 ps-lg-5 mt-6 mt-lg-0" style="padding: 50px;">
+          <h5 class="text-white" style="font-size: 21px; font-weight:700;">I would like to discuss:</h5>
+          <form class="mt-4" method="post">
+            <div class="row">
+              <div class="col-6">
+                <input class="form-controls"
+                  style="width: 100%; padding: 12px 12px; border-radius: 3px; border: 0; font-size:13px;" type="text"
+                  placeholder="Your Name" aria-label="Your Name">
+
+              </div>
+              <div class="col-6"><input class="form-controls"
+                  style="width: 100%; padding: 12px 12px; border-radius: 3px; border: 0; font-size:13px;" type="text"
+                  placeholder="Phone Number" aria-label="Phone Number"></div>
+              <div class="col-6 mt-4"><input class="form-controls"
+                  style="width: 100%; padding: 12px 12px; border-radius: 3px;border:0; font-size:13px; " type="text"
+                  placeholder="Subject" aria-label="Subject"></div>
+              <div class="col-6 mt-4"><button class="request-btn w-100"
+                  style=" font-size:13px; font-weight: 700; border-radius:3px; padding: 12px; border: 0; box-shadow: 0 0 0 transparent; color: #000; background-color: #fdd428; border-color: #fdd428;"
+                  type="submit">Submit</button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Global leadership section-->
+  <section id="Global" class="global section" style="padding: 100px; background-color: #fafafa;">
+    <div class="container">
+      <h3 class="welcome-heading text-center">Global leadership</h3>
+      <hr class="welcome-line mt-3 mb-5">
+      <div class="row">
+        <div class="col-sm-6 col-lg-4 text-center">
+          <div class="card h-100" style="border: 0; border-radius: 11px;"><img class="card-img-top"
+              src="./assets/img/portrait-1.jpg" alt="Reenal Scott">
+            <div class="card-body">
+              <div class="overflow-hidden">
+                <h5>Reenal Scott</h5>
+              </div>
+              <div class="overflow-hidden">
+                <h6 class="fw-normal text-500">Advertising Consultant</h6>
+              </div>
+              <div class="overflow-hidden">
+                <p class="py-1 mb-3">Reenal Scott is the Founder and CEO<br> of Elixir, which he started from his<br>
+                  dorm room
+                  in 2013 with 3 people only.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 mt-4 mt-sm-0 text-center">
+          <div class="card h-100" style="border: 0; border-radius: 11px;"><img class="card-img-top"
+              src="./assets/img/portrait-2.jpg" alt="Lily Anderson">
+            <div class="card-body">
+              <div class="overflow-hidden">
+                <h5>Lily Anderson</h5>
+              </div>
+              <div class="overflow-hidden">
+                <h6 class="fw-normal text-500">Activation Consultant</h6>
+              </div>
+              <div class="overflow-hidden">
+                <p class="py-1 mb-3">Lily leads Elixir UK and oversees the<br> company’s Customer Operations<br> teams
+                  supporting millions ofr users.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 mt-4 mt-lg-0 text-center">
+          <div class="card h-100" style="border: 0; border-radius: 11px;"><img class="card-img-top"
+              src="./assets/img/portrait-3.jpg" alt="Thomas Anderson">
+            <div class="card-body">
+              <div class="overflow-hidden">
+                <h5>Thomas Anderson</h5>
+              </div>
+              <div class="overflow-hidden">
+                <h6 class="fw-normal text-500">Change Management Consultant</h6>
+              </div>
+              <div class="overflow-hidden">
+                <p class="py-1 mb-3">As the VP of People, Thomas’s focus<br> lies in the development and
+                  <br>optimization of
+                  talent retention.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 mt-4 text-center">
+          <div class="card h-100" style="border: 0; border-radius: 11px;"><img class="card-img-top"
+              src="./assets/img/portrait-4.jpg" alt="Legartha Mantana">
+            <div class="card-body">
+              <div class="overflow-hidden">
+                <h5>Legartha Mantana</h5>
+              </div>
+              <div class="overflow-hidden">
+                <h6 class="fw-normal text-500">Brand Management Consultant</h6>
+              </div>
+              <div class="overflow-hidden">
+                <p class="py-1 mb-3">As General Counsel of Elixir, Tony<br> oversees global legal activities and<br>
+                  policies
+                  across all aspects.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 mt-4 text-center">
+          <div class="card h-100" style="border: 0; border-radius: 11px;"><img class="card-img-top"
+              src="./assets/img/portrait-5.jpg" alt="John Snow">
+            <div class="card-body">
+              <div class="overflow-hidden">
+                <h5>John Snow</h5>
+              </div>
+              <div class="overflow-hidden">
+                <h6 class="fw-normal text-500">Business Analyst</h6>
+              </div>
+              <div class="overflow-hidden">
+                <p class="py-1 mb-3">John has overseen the meteoric<br> growth while protecting scaling its<br> uniquely
+                  creative and culture.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 mt-4 text-center">
+          <div class="card h-100" style="border: 0; border-radius: 11px;"><img class="card-img-top"
+              src="./assets/img/portrait-6.jpg" alt="Ragner Lothbrok">
+            <div class="card-body">
+              <div class="overflow-hidden">
+                <h5>Ragner Lothbrok</h5>
+              </div>
+              <div class="overflow-hidden">
+                <h6 class="fw-normal text-500">Business Consultant</h6>
+              </div>
+              <div class="overflow-hidden">
+                <p class="py-1 mb-3">Ragner, SVP of Engineering, oversees<br> Elixir’s vast engineering organization<br>
+                  which
+                  drives the core programming.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Right step section-->
+  <section id="Right-step" class="right-step section" data-aos="zoom-out" data-aos-duration="1000">
+    <div class="bg-holder overlay overlay-elixir right"></div>
+    <div class="container">
+      <div class="d-flex" style="position: relative; bottom:410px;">
+        <span class="me-3"> <img src="./assets/img/checkmark.png" alt="checkmark"
+            style="width: 55px; margin-top: 10px; font-weight: 700;"></span>
+        <div class="flex-1">
+          <h2 class=" fs-lg-4" style="font-size:60px; font-weight: 700; color: #FDD428;">Take the right step,<br><span
+              class="text-white">do the big things.</span></h2>
+          <div class="row mt-4" style="margin-right: -250px;">
+            <div class="overflow-hidden col-md-3">
+              <div class=" fs-lg-4 mb-0  text-white mt-lg-5 mt-3 lh-xs" style="font-size: 50px; font-weight: 700;">52
+              </div>
+              <h6 class="text-white  fw-bold mb-3" style="font-size: 15px; opacity: 1;">Cases Solved</h6>
+            </div>
+            <div class="overflow-hidden col col-lg-3">
+              <div class=" fs-lg-4 mb-0  text-white mt-lg-5 mt-3 lh-xs" style="font-size: 50px; font-weight: 700;">164
+              </div>
+              <h6 class=" fw-bold text-white" style="font-size: 15px; opacity: 1;">Trained Experts</h6>
+            </div>
+            <div class="w-100 d-flex d-lg-none"></div>
+            <div class="overflow-hidden col-md-3">
+              <div class=" fs-lg-4 mb-0 fw-bold text-white mt-lg-5 mt-3 lh-xs"
+                style="font-size: 50px; font-weight: 700;">38</div>
+              <h6 class=" fw-bold text-white" style="font-size: 15px; opacity: 1;">Branches</h6>
+            </div>
+            <div class="overflow-hidden col col-lg-3">
+              <div class=" fs-lg-4 mb-0 fw-bold text-white mt-lg-5 mt-3 lh-xs"
+                style="font-size: 50px; font-weight: 700;">100</div>
+              <h6 class=" fw-bold text-white" style="font-size: 15px; opacity: 1;">Satisfied Clients</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Client section-->
+  <section id="client" class="bg-white mt-0 pt-0">
+    <div class="container">
+      <div class="row" style="position: relative; bottom:180px; left:60px;">
+        <div class="col-4 col-md-3 "><img class="rounded-3  img-fluid" src="./assets/img/client3.png" alt="Member"
+            style="margin-left:40px ;"></div>
+        <div class="col-md-9 mt-4 mt-md-0 px-4 px-sm-3">
+          <p class="lead" style="opacity: 0.8; font-size:22px; font-weight: 400; margin-bottom: 10px;">As a sales
+            gamification company, we were skeptical to work with<br> a consultant to optimize our sales emails, but
+            Elixir was highly<br> recommended by many other Y-Combinator startups we knew.<br> Elixir helped us run a ~6
+            week email campaign.</p>
+          <h6 class="mb-1" style="margin-top: 29px; color: #2A3855; font-size: 17px; font-weight:700;">David Beckham
+          </h6>
+          <p class="mb-0 text-500" style="color: #949494;">Chairman, Harmony Corporation</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--TVC section-->
+  <section id="TVC" class="tvc section"
+    style="background-color: #f2f2f2; padding:60px; margin-top: 0px; position: relative; bottom:50px ;">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-4 col-md-2 my-3 overflow-hidden"><img class="img-fluid" src="./assets/img/logo1.png"
+            alt="partnerco"></div>
+        <div class="col-4 col-md-2 my-3 overflow-hidden"><img class="img-fluid" src="./assets/img/logo2.png" alt="tvc">
+        </div>
+        <div class="col-4 col-md-2 my-3 overflow-hidden"><img class="img-fluid" src="./assets/img/logo3.png"
+            alt="arcade"></div>
+        <div class="col-4 col-md-2 my-3 overflow-hidden"><img class="img-fluid" src="./assets/img/logo4.png"
+            alt="bearbrand"></div>
+        <div class="col-4 col-md-2 my-3 overflow-hidden"><img class="img-fluid" src="./assets/img/logo5.png"
+            alt="fast brothers"></div>
+        <div class="col-4 col-md-2 my-3 overflow-hidden"><img class="img-fluid" src="./assets/img/logo6.png"
+            alt="harculis beards"></div>
+      </div>
+    </div>
+  </section>
+  <!--Latest News section-->
+  <section id="News" class="news section "
+    style="background-color: #fafafa; padding: 100px; position: relative; bottom: 50px;">
+    <div class="container">
+      <h3 class="welcome-heading text-center">Latest News</h3>
+      <hr class="welcome-line mt-3" style="margin-bottom:75px;">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card" style="border: 0; border-radius:13px;">
+            <img src="./assets/img/news.img1.jpg" class="card-img-top" style="border-top-left-radius: .625rem;
+    border-top-right-radius: .625rem;" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Tax impacts of lease mean<br> accounting change</h5>
+              <h6 style="color: #949494; font-weight: 400; font-size: 17px; margin-bottom:30px;">By Paul O'Sullivan</h6>
+              <p class="card-text">HMRC released a consultation <br>document to flag some potential tax<br> impacts that
+                a forthcoming change...</p>
+              <div class="service-btn">
+                <a href="#">Learn More</a>
+                <div class="news-btn ms-2" style="position: relative; bottom:21px;"><span
+                    class="d-inline-block">⟶</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card" style="border: 0; border-radius:13px;">
+            <img src="./assets/img/news.img2.jpg" class="card-img-top" style="border-top-left-radius: .625rem;
+    border-top-right-radius: .625rem;" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">What brexit means for data<br> protection law</h5>
+              <h6 style="color: #949494; font-weight: 400; font-size: 17px; margin-bottom:30px;">By Enrico Ambrosi</h6>
+              <p class="card-text">Assuming that the referendum is not<br> ignored completely, there are two<br>
+                possible futures for the UK...</p>
+              <div class="service-btn">
+                <a href="#">Learn More</a>
+                <div class="news-btn ms-2" style="position: relative; bottom:21px;"><span
+                    class="d-inline-block">⟶</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card" style="border: 0; border-radius: 13px;">
+            <img src="./assets/img/news.img3.jpg" class="card-img-top" style="border-top-left-radius: .625rem;
+    border-top-right-radius: .625rem;" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">The growing meanace of<br> social engineering fraud</h5>
+              <h6 style="color: #949494; font-weight: 400; font-size: 17px; margin-bottom:30px;">By Robson</h6>
+              <p class="card-text">Social engineering involves the<br> collection of information from various<br>
+                sources about a target...</p>
+              <div class="service-btn">
+                <a href="#">Learn More</a>
+                <div class="news-btn ms-2" style="position: relative; bottom:21px;"><span
+                    class="d-inline-block">⟶</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Footer section-->
+  <section id="footer" class="footer section"
+    style="background-color:#3D4C6F; position: relative; bottom:51px; padding-top:100px; padding-bottom:185px;">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="text-white rounded-3" style="background-color: #2A3855; padding:64px;">
+            <h4 class="text-white mb-1" style="font-size:29px; font-weight: 700;">Sign up for email alerts</h4>
+            <p class="text-white" style="font-size: 17px; margin-bottom:25px;">Stay current with our latest insights</p>
+            <form class="mt-4">
+              <div class="row align-items-center">
+                <div class="col-md-7 pe-md-0">
+                  <div class="input-group"><input class="form-controls" type="email" placeholder="Enter Email Here"
+                      style="font-size:12px; padding: 14px 10px; color: #6a6a6a; border:1px solid #e1e1e1; border-radius:3px; width: 96%; background-color: #fafafa;">
+                  </div>
+                </div>
+                <div class="col-md-5 mt-3 mt-md-0">
+                  <div><button class="footer-btn" type="submit"
+                      style="color: #2A3855; font-weight:600; font-size: 13px; border: 0; padding: 14px 55px; border-radius: 3px; background-color: #fdd428;"><span>Submit</span></button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-6 mt-4 mt-lg-0">
+          <div class="row">
+            <div class="col-6 col-lg-4 text-white ms-lg-auto">
+              <ul class="list-unstyled">
+                <li class="mb-3" style="font-size:17px; font-weight:600;"><a class="text-white"
+                    href="contact.html">Contact Us</a></li>
+                <li class="mb-3" style="font-size:17px; font-weight:600;"><a class="text-white" href="#!">FAQ</a></li>
+                <li class="mb-3" style="font-size:17px; font-weight:600;"><a class="text-white" href="#!">Privacy
+                    Policy</a></li>
+                <li class="mb-3" style="font-size:17px; font-weight:600;"><a class="text-white" href="#!">Terms of
+                    Use</a></li>
+                <li class="mb-3" style="font-size:17px; font-weight:600;"><a class="text-white" href="#!">Global
+                    Office</a></li>
+                <li class="mb-3" style="font-size:17px; font-weight:600;"><a class="text-white" href="#!">Local
+                    Office</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-sm-5 ms-sm-auto">
+              <ul class="list-unstyled">
+                <li class="mb-3"><a class="text-decoration-none d-flex align-items-center" href="#!"><i
+                      class="ri-linkedin-fill"></i><span class="brand-icon me-3"></span>
+                    <h5 class="text-white mb-0 d-inline-block">
+                      Linkedin
+                    </h5>
+                  </a></li>
+                <li class="mb-3"><a class="text-decoration-none d-flex align-items-center" href="#!"><i
+                      class="ri-twitter-fill"></i><span class="brand-icon me-3">
+                    </span>
+                    <h5 class="fs-0 text-white mb-0 d-inline-block">Twitter</h5>
+                  </a></li>
+                <li class="mb-3"><a class="text-decoration-none d-flex align-items-center" href="#!">
+                    <i class="ri-facebook-fill"></i><span class="brand-icon me-3">
+                    </span>
+                    <h5 class="fs-0 text-white mb-0 d-inline-block">Facebook</h5>
+                  </a></li>
+                <li class="mb-3"><a class="text-decoration-none d-flex align-items-center" href="#!">
+                    <i class="ri-google-fill"></i><span class="brand-icon me-3">
+                    </span>
+                    <h5 class="fs-0 text-white mb-0 d-inline-block">Google+</h5>
+                  </a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!--Footer end section-->
+  <footer class="footer text-center py-4" style=" position: relative; bottom: 136px; background-color: #2A3855;">
+    <div class="container">
+      <div class="row align-items-center opacity-85 text-white" style="padding: 8px;">
+        <div class="col-sm-3 text-white"><a href="#"><img src="./assets/img/logo-light.png" class="footer-img"></a>
+        </div>
+        <div class="col-sm-6 mt-3 mt-sm-0">
+          <p class="lh-lg mb-0" style="opacity: 0.8; font-weight: 600; font-size: 17px;">© Copyright 2021 Elixir Inc.
+          </p>
+        </div>
+        <div class="col text-sm-end mt-3 mt-sm-0" style="font-weight: 600; opacity: 0.8; font-size: 17px;"><span
+            class="footer-end">Designed by </span><a class="text-white" href="#" style="text-decoration: none; "
+            target="_blank">Themewagon</a></div>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+
+
+
+  <script src=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>
